@@ -384,6 +384,7 @@ _🌟 most interesting_
 
 ### 📱 Apps
 * **[DetailsPro - Design tool for SwiftUI](https://detailspro.app)**
+* **[HealthSync](https://healthsync.megabyte.sh/apple-health-app-sync)** A SwiftUI iOS app that syncs selected Apple Health data from HealthKit to a private backend API.
 * **[Vulcan](https://www.purecreek.com)** An app for creating SwiftUI apps.
 
 #### ❤️ Contributing
